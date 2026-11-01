@@ -1,6 +1,6 @@
 {{ define "main" }}
 <section class="hero-home"><div class="in">
-  <h1>{{ .Title }}</h1>
+  <h1>{{ .Params.h1 | default .Title }}</h1>
   <p class="sub">口コミの集合知で選ぶ、子連れにやさしい宿。{{ len .Pages }}軒</p>
 </div></section>
 <div class="list">
