@@ -28,22 +28,22 @@ reviewCount: 3146
 
 <p class="lead">露天風呂付客室、サウナ付客室、展望部屋、バリアフリールームなど8種以上の客室タイプ。</p>
 
-<p class="intro">伊香保温泉　ホテル松本楼は、渋川市にある総合★4.53（楽天トラベルの口コミ3146件）の宿です。子連れ・赤ちゃん連れのご家族からは、「子供が遊べる施設が充実」・「子供が騒いでも大丈夫」といった点が口コミで支持されています。このページでは、楽天トラベルの口コミから子連れ目線のポイントをまとめました（1泊 13,000円〜）。</p>
+<p class="intro">伊香保温泉　ホテル松本楼は、渋川市にある総合★4.53（楽天トラベルの口コミ3146件）の宿です。子連れ・赤ちゃん連れのご家族からは、「子供が遊べる施設が充実」・「子連れでも気兼ねなく」といった点が口コミで支持されています。このページでは、楽天トラベルの口コミから子連れ目線のポイントをまとめました（1泊 13,000円〜）。</p>
 
 <div class="safe"><div class="s"><div class="t">◎ お世話</div><div class="d">ベビー用品・お世話しやすい設備</div></div><div class="s"><div class="t">◎ 安全・添い寝</div><div class="d">添い寝・小さな子も安心の部屋</div></div><div class="s"><div class="t">◎ 食事・アレルギー</div><div class="d">離乳食・アレルギー・部屋食など</div></div></div>
 
 <h2>口コミでわかる、子連れにおすすめな理由</h2><div class="reasons"><div class="reason"><span class="rt">お風呂</span><span class="rx">「貸切風呂と大浴場両方に子供用の入浴グッズが沢山用意されていたので助かりました」</span></div><div class="reason"><span class="rt">接客</span><span class="rx">「料理の量も丁度良く、子供優先で対応してくれて、すごい良かったです」</span></div><div class="reason"><span class="rt">お部屋</span><span class="rx">「すべり台のついた部屋で子供が喜んでいました」</span></div><div class="reason"><span class="rt">設備</span><span class="rx">「周りもお客さんも子供の月齢によって椅子など用意して貰えていました」</span></div><div class="reason"><span class="rt">子連れ歓迎</span><span class="rx">「子供連れの方は安心してお泊まりできると思います」</span></div><div class="reason"><span class="rt">食事</span><span class="rx">「キッズルーム付きの食事処でしたが、他の利用客も子連れなので泣き出してもあまり気にしなくて良い環境でありがたかったです」</span></div></div><p class="reason-src">— 楽天トラベルの口コミより（実際に泊まったご家族の声）</p>
 
 <h2>この宿、子供にうれしい</h2><div class="pt"><div class="pt-t">子供が遊べる施設が充実</div><div class="pt-b">遊び場やアクティビティで、子供を退屈させない</div></div><div class="pt"><div class="pt-t">お部屋が広くてのびのび</div><div class="pt-b">端から端まで動き回れる広さで、子供ものびのび</div></div>
-<h2>パパママにうれしい</h2><div class="pt"><div class="pt-t">子供が騒いでも大丈夫</div><div class="pt-b">多少さわいでも、気兼ねなく過ごせる雰囲気</div></div><div class="pt"><div class="pt-t">貸切・家族風呂</div><div class="pt-b">人目を気にせず、子供と一緒にゆっくり入れる</div></div>
+<h2>パパママにうれしい</h2><div class="pt"><div class="pt-t">子連れでも気兼ねなく</div><div class="pt-b">周りに気をつかわず、子連れでくつろげたという口コミ</div></div><div class="pt"><div class="pt-t">貸切・家族風呂</div><div class="pt-b">人目を気にせず、子供と一緒にゆっくり入れる</div></div>
 <details class="evi"><summary>この宿の「子連れにいい」の根拠（口コミ・公式情報）</summary><ul><li><span class="src">口コミ</span>キッズスペース付き食事会場は上の子どもがえらく気に入ってあと100回泊まる</li><li><span class="src">口コミ</span>ただ、隣の部屋のお子さんが長時間走り回る音が聞こえ、少し気になりました</li><li><span class="src">口コミ</span>夕食が上記の会場でしたが、乳幼児同伴の宿泊者専用の区画になっており、おもちゃも完備されてましたので、気兼ねなく食事を楽しめました</li><li><span class="src">口コミ</span>貸切風呂と大浴場両方に子供用の入浴グッズが沢山用意されていたので助かりました</li></ul></details>
 
 <h2>お部屋</h2><figure class="ph"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/19271/19271_heya.jpg" alt="伊香保温泉　ホテル松本楼の客室（子連れにうれしい広さ）" loading="lazy"><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D19271" target="_blank" rel="nofollow sponsored">客室つきプランを見る（楽天トラベルで見る）</a></p>
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">湯沸かしポット</span><span class="chip">加湿器</span></div>
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食は個室・ダイニングルームで。食事の口コミ評価は★4.54</p>
-<h2>お風呂</h2><figure class="ph"><img width="720" height="480" src="bath_rotenburo.jpg" alt="お風呂イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">大浴場・露天風呂・サウナ・家族風呂など。お風呂の口コミ評価は★4.61</p>
+<h2>お風呂</h2><p class="amb-t">大浴場・露天風呂・サウナ・家族風呂など。お風呂の口コミ評価は★4.61</p>
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:91%"></span></span><span class="num">4.54</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:92%"></span></span><span class="num">4.61</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.5</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:93%"></span></span><span class="num">4.66</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:87%"></span></span><span class="num">4.33</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.49</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「貸切風呂と大浴場両方に子供用の入浴グッズが沢山用意されていたので助かりました」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 3146
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>伊香保温泉　ホテル松本楼の夕食は個室・ダイニングルームでいただけます。食事の口コミ評価は★4.54です。口コミには「子供がまだ小さいですが食事場所も配慮されており、貸切風呂などもあったのでとても過ごしやすかったです」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>伊香保温泉　ホテル松本楼には大浴場・露天風呂・家族風呂などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>伊香保温泉　ホテル松本楼は子連れ・赤ちゃん連れにおすすめですか？</summary><p>渋川市にある伊香保温泉　ホテル松本楼は、楽天トラベルの口コミ3146件で総合★4.53。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="480" src="area_onsen_town.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.53・口コミ3146件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 3146
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Bokido of Hotel Urashima01o4592.jpg by 663highland / CC BY 2.5（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bokido_of_Hotel_Urashima01o4592.jpg/1280px-Bokido_of_Hotel_Urashima01o4592.jpg" rel="nofollow">出典</a>）</li><li>Beech forest in Nyuto Onsenkyo (1).jpg by 掬茶 / CC BY-SA 4.0（<a href="wikimedia" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>

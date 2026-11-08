@@ -36,14 +36,14 @@ reviewCount: 1108
 
 <h2>この宿、子供にうれしい</h2><div class="pt"><div class="pt-t">スタッフが子供に優しい</div><div class="pt-b">子供にも気さくに接してくれる、あたたかい宿</div></div><div class="pt"><div class="pt-t">子供のごはんも本格的</div><div class="pt-b">子供用の食事まで手を抜かない献立</div></div>
 <h2>パパママにうれしい</h2><div class="pt"><div class="pt-t">子供が騒いでも大丈夫</div><div class="pt-b">多少さわいでも、気兼ねなく過ごせる雰囲気</div></div><div class="pt"><div class="pt-t">お部屋・個室で部屋食</div><div class="pt-b">人目を気にせず、子供を見ながらゆっくり食べられる</div></div>
-<details class="evi"><summary>この宿の「子連れにいい」の根拠（口コミ・公式情報）</summary><ul><li><span class="src">口コミ</span>スタッフの方が子供にたくさん話しかけてくれて、とても嬉しかったです</li><li><span class="src">口コミ</span>子供の食事もとても凝っていて、喜んで食べておりました</li><li><span class="src">口コミ</span>食事を個室で食べられるプランにしたので、子供連れでも周りを気にせず過ごせて良かったです</li><li><span class="src">口コミ</span>部屋食で、娘の離乳食としてお粥と豆腐のお味噌汁を出してくださいます</li></ul></details>
+<details class="evi"><summary>この宿の「子連れにいい」の根拠（口コミ・公式情報）</summary><ul><li><span class="src">口コミ</span>スタッフの方が子供にたくさん話しかけてくれて、とても嬉しかったです</li><li><span class="src">口コミ</span>子供の食事もとても凝っていて、喜んで食べておりました</li><li><span class="src">口コミ</span>部屋食でしたので騒がしい子ども2人を気にせず食べられたのも良かったです</li><li><span class="src">口コミ</span>部屋食で、娘の離乳食としてお粥と豆腐のお味噌汁を出してくださいます</li></ul></details>
 
 <h2>お部屋</h2><figure class="ph"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/70947/70947_room.jpg" alt="ゆらりゆら　水鳥の宿　さきはなの客室（子連れにうれしい広さ）" loading="lazy"><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D70947" target="_blank" rel="nofollow sponsored">客室つきプランを見る（楽天トラベルで見る）</a></p>
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">湯沸かしポット</span><span class="chip">加湿器</span></div>
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はお部屋（部屋食）・個室で。食事の口コミ評価は★4.62</p>
-<h2>お風呂</h2><figure class="ph"><img width="720" height="480" src="bath_rotenburo.jpg" alt="お風呂イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">大浴場・露天風呂など。お風呂の口コミ評価は★4.41</p>
+<h2>お風呂</h2><p class="amb-t">大浴場・露天風呂など。お風呂の口コミ評価は★4.41</p>
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:92%"></span></span><span class="num">4.62</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:88%"></span></span><span class="num">4.41</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:86%"></span></span><span class="num">4.28</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:93%"></span></span><span class="num">4.63</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:87%"></span></span><span class="num">4.34</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:85%"></span></span><span class="num">4.24</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「子連れに嬉しい部屋食プランで美味しい料理とお酒をゆっくり楽しめました」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 1108
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>ゆらりゆら　水鳥の宿　さきはなの夕食はお部屋（部屋食）・個室でいただけます。食事の口コミ評価は★4.62です。口コミには「初めて子供との旅行でしたがプランにもあったようにオムツの用意や離乳食の温めなどサービスがありとても助かりました」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>ゆらりゆら　水鳥の宿　さきはなには大浴場・露天風呂などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>ゆらりゆら　水鳥の宿　さきはなは子連れ・赤ちゃん連れにおすすめですか？</summary><p>阿賀野市にあるゆらりゆら　水鳥の宿　さきはなは、楽天トラベルの口コミ1108件で総合★4.51。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="480" src="area_onsen_town.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.51・口コミ1108件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 1108
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ #新潟旅行</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Bokido of Hotel Urashima01o4592.jpg by 663highland / CC BY 2.5（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bokido_of_Hotel_Urashima01o4592.jpg/1280px-Bokido_of_Hotel_Urashima01o4592.jpg" rel="nofollow">出典</a>）</li><li>Beech forest in Nyuto Onsenkyo (1).jpg by 掬茶 / CC BY-SA 4.0（<a href="wikimedia" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>

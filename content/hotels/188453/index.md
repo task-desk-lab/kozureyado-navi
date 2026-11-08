@@ -43,7 +43,7 @@ reviewCount: 556
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はレストランで。食事の口コミ評価は★4.43</p>
 
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:89%"></span></span><span class="num">4.43</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:84%"></span></span><span class="num">4.18</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:92%"></span></span><span class="num">4.62</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:88%"></span></span><span class="num">4.4</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:84%"></span></span><span class="num">4.2</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:88%"></span></span><span class="num">4.42</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「子ども用の椅子や食器もあり、子連れでも快適にブッフェを楽しむことが出来て嬉しい」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 556
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>ノボテル奈良の夕食はレストランでいただけます。食事の口コミ評価は★4.43です。口コミには「有料だと思っていた子どもの朝食が無料だったからよかったのですが、損した気分です」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>ベビーベッドは借りられますか？</summary><p>ノボテル奈良は客室設備にベビーベッドの記載があります。台数に限りがある場合があるので、予約時のリクエストがおすすめです。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>ノボテル奈良には大浴場などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>ノボテル奈良は子連れ・赤ちゃん連れにおすすめですか？</summary><p>奈良市にあるノボテル奈良は、楽天トラベルの口コミ556件で総合★4.43。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="480" src="area_onsen_town.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.43・口コミ556件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 556
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Beech forest in Nyuto Onsenkyo (1).jpg by 掬茶 / CC BY-SA 4.0（<a href="wikimedia" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>

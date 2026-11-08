@@ -43,7 +43,7 @@ reviewCount: 52
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">食事の口コミ評価は★4.82</p>
 
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:96%"></span></span><span class="num">4.82</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:86%"></span></span><span class="num">4.3</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:92%"></span></span><span class="num">4.62</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:97%"></span></span><span class="num">4.84</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:95%"></span></span><span class="num">4.76</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:92%"></span></span><span class="num">4.62</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「子供は海の方へ散歩に行ったり、虫取り網を貸していただいて、蝶を追いかけたり、夜は焚き火で花火や焼きマシュマロをしたりと大喜びでした」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 52
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>Ｓｔａｙ　Ｋｕｍａｎｏ　Ｋｕｓｈｉｍｏｔｏ．の夕食は館内のお食事処でいただけます。食事の口コミ評価は★4.82です。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>Ｓｔａｙ　Ｋｕｍａｎｏ　Ｋｕｓｈｉｍｏｔｏ．は子連れ・赤ちゃん連れにおすすめですか？</summary><p>串本町にあるＳｔａｙ　Ｋｕｍａｎｏ　Ｋｕｓｈｉｍｏｔｏ．は、楽天トラベルの口コミ52件で総合★4.86。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="233" src="area_sea_coast.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.86・口コミ52件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 52
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Izu peninsula UNESCO geopark 2022 Sept 12 various 18 34 43 702000.jpeg by Nesnad / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Izu_peninsula_UNESCO_geopark_2022_Sept_12_various_18_34_43_702000.jpeg/1280px-Izu_peninsula_UNESCO_geopark_2022_Sept_12_various_18_34_43_702000.jpeg" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>

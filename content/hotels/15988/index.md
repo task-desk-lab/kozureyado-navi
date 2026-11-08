@@ -41,9 +41,9 @@ reviewCount: 3120
 <h2>お部屋</h2><figure class="ph"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/15988/15988_kan.jpg" alt="磐梯熱海温泉　ホテル華の湯の客室（子連れにうれしい広さ）" loading="lazy"><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D15988" target="_blank" rel="nofollow sponsored">客室つきプランを見る（楽天トラベルで見る）</a></p>
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">湯沸かしポット</span><span class="chip">加湿器(貸出)</span><span class="chip">湯沸かしポット(貸出)</span><span class="chip">プール(夏期のみ)</span><span class="chip">屋外プール</span><span class="chip">ゲームコーナー</span></div>
 <h2>お食事</h2><figure class="ph"><img width="720" height="540" src="meal_kaisen.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はレストラン(バイキング)・食事処で。食事の口コミ評価は★4.52</p>
-<h2>お風呂</h2><figure class="ph"><img width="720" height="480" src="bath_rotenburo.jpg" alt="お風呂イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">大浴場・露天風呂・サウナ・家族風呂など。お風呂の口コミ評価は★4.55</p>
+<h2>お風呂</h2><p class="amb-t">大浴場・露天風呂・サウナ・家族風呂など。お風呂の口コミ評価は★4.55</p>
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.52</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:91%"></span></span><span class="num">4.55</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:89%"></span></span><span class="num">4.47</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.48</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:86%"></span></span><span class="num">4.32</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:87%"></span></span><span class="num">4.33</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「予約時間より少々早くても「大丈夫ですよ」と親切にスタッフさんが案内してくれて子供たちも喜んでいました」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 3120
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>磐梯熱海温泉　ホテル華の湯の夕食はレストラン(バイキング)・食事処でいただけます。食事の口コミ評価は★4.52です。口コミには「宿のロビー、ご飯、お部屋、お風呂（お風呂は特に素晴らしかった）から40代の私には「あれ？子供の頃に家族旅行で来たことある」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>磐梯熱海温泉　ホテル華の湯には大浴場・露天風呂・家族風呂などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>磐梯熱海温泉　ホテル華の湯は子連れ・赤ちゃん連れにおすすめですか？</summary><p>郡山市にある磐梯熱海温泉　ホテル華の湯は、楽天トラベルの口コミ3120件で総合★4.44。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="233" src="area_sea_coast.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.44・口コミ3120件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 3120
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ #熱海</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>AEON-Mall-Makuhari-Shintoshin 11 2021-11.jpg by RuinDig/Yuki Uchida / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg/1280px-AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg" rel="nofollow">出典</a>）</li><li>Bokido of Hotel Urashima01o4592.jpg by 663highland / CC BY 2.5（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bokido_of_Hotel_Urashima01o4592.jpg/1280px-Bokido_of_Hotel_Urashima01o4592.jpg" rel="nofollow">出典</a>）</li><li>Izu peninsula UNESCO geopark 2022 Sept 12 various 18 34 43 702000.jpeg by Nesnad / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Izu_peninsula_UNESCO_geopark_2022_Sept_12_various_18_34_43_702000.jpeg/1280px-Izu_peninsula_UNESCO_geopark_2022_Sept_12_various_18_34_43_702000.jpeg" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>AEON-Mall-Makuhari-Shintoshin 11 2021-11.jpg by RuinDig/Yuki Uchida / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg/1280px-AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg" rel="nofollow">出典</a>）</li></ul></footer>

@@ -41,9 +41,9 @@ reviewCount: 5136
 <h2>お部屋</h2><figure class="ph"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/5487/5487_meal.jpg" alt="エンゼルグランディア越後中里（越後湯沢）の客室（子連れにうれしい広さ）" loading="lazy"><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D5487" target="_blank" rel="nofollow sponsored">客室つきプランを見る（楽天トラベルで見る）</a></p>
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">湯沸かしポット</span><span class="chip">加湿器</span><span class="chip">電子レンジ（一部・要予約）</span><span class="chip">ミニキッチン（一部・要予約）</span><span class="chip">【赤ちゃん連れママ応援情報】①温泉大浴場にベビーベッド②キッズルーム③キッズバイキングコーナー</span><span class="chip">【赤ちゃん連れママ応援売店商品】①離乳食②赤ちゃん用おむつ③赤ちゃん水泳用おむつ④粉ミルク</span><span class="chip">プール(通年)</span><span class="chip">屋外プール</span></div>
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はレストラン・レストラン(バイキング)で。食事の口コミ評価は★4.5</p>
-<h2>お風呂</h2><figure class="ph"><img width="720" height="480" src="bath_rotenburo.jpg" alt="お風呂イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">大浴場・露天風呂・サウナなど。お風呂の口コミ評価は★4.31</p>
+<h2>お風呂</h2><p class="amb-t">大浴場・露天風呂・サウナなど。お風呂の口コミ評価は★4.31</p>
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.5</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:86%"></span></span><span class="num">4.31</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:83%"></span></span><span class="num">4.17</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:85%"></span></span><span class="num">4.23</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:84%"></span></span><span class="num">4.22</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:83%"></span></span><span class="num">4.15</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「敷地内で持参した花火をさせられるところあり、小さいですがキッズスペースあり、浴場に子供用のドレッサーあり（4歳児が喜んで髪の毛を乾かしてくれました神）」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 5136
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>エンゼルグランディア越後中里（越後湯沢）の夕食はレストラン・レストラン(バイキング)でいただけます。食事の口コミ評価は★4.5です。口コミには「ビュッフェでは離乳食やキッズエリアがありました」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>エンゼルグランディア越後中里（越後湯沢）には大浴場・露天風呂などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>エンゼルグランディア越後中里（越後湯沢）は子連れ・赤ちゃん連れにおすすめですか？</summary><p>湯沢町にあるエンゼルグランディア越後中里（越後湯沢）は、楽天トラベルの口コミ5136件で総合★4.3。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="479" src="area_snow_onsen.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.3・口コミ5136件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 5136
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ #新潟旅行</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Bokido of Hotel Urashima01o4592.jpg by 663highland / CC BY 2.5（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bokido_of_Hotel_Urashima01o4592.jpg/1280px-Bokido_of_Hotel_Urashima01o4592.jpg" rel="nofollow">出典</a>）</li><li>Nozawa Onsen 01.jpg by Hideyuki KAMON / CC BY-SA 2.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Nozawa_Onsen_01.jpg/1280px-Nozawa_Onsen_01.jpg" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>

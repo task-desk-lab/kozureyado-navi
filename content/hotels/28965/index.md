@@ -28,22 +28,22 @@ reviewCount: 548
 
 <p class="lead">寝湯露天風呂付き、檜露天付き、石風呂内湯付き、川辺の和室など5つのお部屋タイプの全10室の御宿。</p>
 
-<p class="intro">嬉野温泉　御宿　高砂は、嬉野市にある総合★4.47（楽天トラベルの口コミ548件）の宿です。子連れ・赤ちゃん連れのご家族からは、「スタッフが子供に優しい」・「子供が騒いでも大丈夫」といった点が口コミで支持されています。このページでは、楽天トラベルの口コミから子連れ目線のポイントをまとめました（1泊 8,800円〜）。</p>
+<p class="intro">嬉野温泉　御宿　高砂は、嬉野市にある総合★4.47（楽天トラベルの口コミ548件）の宿です。子連れ・赤ちゃん連れのご家族からは、「スタッフが子供に優しい」・「子連れでも気兼ねなく」といった点が口コミで支持されています。このページでは、楽天トラベルの口コミから子連れ目線のポイントをまとめました（1泊 8,800円〜）。</p>
 
 <div class="safe"><div class="s"><div class="t">○ お世話</div><div class="d">ベビー用品・お世話しやすい設備</div></div><div class="s"><div class="t">◎ 安全・添い寝</div><div class="d">添い寝・小さな子も安心の部屋</div></div><div class="s"><div class="t">◎ 食事・アレルギー</div><div class="d">離乳食・アレルギー・部屋食など</div></div></div>
 
 <h2>口コミでわかる、子連れにおすすめな理由</h2><div class="reasons"><div class="reason"><span class="rt">接客</span><span class="rx">「接客して下さったネパールの研修生のお兄さん、子供に優しくして下さりありがとうございました(⋆ᴗ͈ˬᴗ͈)”」</span></div><div class="reason"><span class="rt">お風呂</span><span class="rx">「部屋風呂は赤ちゃんと一緒に周囲に気兼ねなく入れる」</span></div></div><p class="reason-src">— 楽天トラベルの口コミより（実際に泊まったご家族の声）</p>
 
 <h2>この宿、子供にうれしい</h2><div class="pt"><div class="pt-t">スタッフが子供に優しい</div><div class="pt-b">子供にも気さくに接してくれる、あたたかい宿</div></div><div class="pt"><div class="pt-t">子供のごはんも本格的</div><div class="pt-b">子供用の食事まで手を抜かない献立</div></div>
-<h2>パパママにうれしい</h2><div class="pt"><div class="pt-t">子供が騒いでも大丈夫</div><div class="pt-b">多少さわいでも、気兼ねなく過ごせる雰囲気</div></div><div class="pt"><div class="pt-t">子供も安心して眠れる</div><div class="pt-b">低いベッドや布団で、添い寝もしやすい</div></div>
+<h2>パパママにうれしい</h2><div class="pt"><div class="pt-t">子連れでも気兼ねなく</div><div class="pt-b">周りに気をつかわず、子連れでくつろげたという口コミ</div></div><div class="pt"><div class="pt-t">子供も安心して眠れる</div><div class="pt-b">低いベッドや布団で、添い寝もしやすい</div></div>
 <details class="evi"><summary>この宿の「子連れにいい」の根拠（口コミ・公式情報）</summary><ul><li><span class="src">口コミ</span>接客して下さったネパールの研修生のお兄さん、子供に優しくして下さりありがとうございました(⋆ᴗ͈ˬᴗ͈)”</li><li><span class="src">口コミ</span>子供の料理もお子様ランチだけでなく何と焼肉と刺身まで</li><li><span class="src">口コミ</span>部屋風呂は赤ちゃんと一緒に周囲に気兼ねなく入れる</li><li><span class="src">口コミ</span>・敷布団は高さがあまりないタイプなので赤ちゃんとも添い寝しやすい</li></ul></details>
 
 <h2>お部屋</h2><figure class="ph"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/28965/28965_bath.jpg" alt="嬉野温泉　御宿　高砂の客室（子連れにうれしい広さ）" loading="lazy"><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D28965" target="_blank" rel="nofollow sponsored">客室つきプランを見る（楽天トラベルで見る）</a></p>
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">加湿器(貸出)</span></div>
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はお部屋（部屋食）で。食事の口コミ評価は★4.6</p>
-<h2>お風呂</h2><figure class="ph"><img width="720" height="480" src="bath_rotenburo.jpg" alt="お風呂イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">露天風呂など。お風呂の口コミ評価は★4.58</p>
+<h2>お風呂</h2><p class="amb-t">露天風呂など。お風呂の口コミ評価は★4.58</p>
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:92%"></span></span><span class="num">4.6</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:92%"></span></span><span class="num">4.58</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:87%"></span></span><span class="num">4.36</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.51</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:87%"></span></span><span class="num">4.36</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:86%"></span></span><span class="num">4.31</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「貸切り家族風呂もあって、子供がいてものんびり入れたのでよかったです(*^^*)」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 548
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>嬉野温泉　御宿　高砂の夕食はお部屋（部屋食）でいただけます。食事の口コミ評価は★4.6です。口コミには「でも食事と温泉は良い感じで、子連れでも楽しめました」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>嬉野温泉　御宿　高砂には露天風呂などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>嬉野温泉　御宿　高砂は子連れ・赤ちゃん連れにおすすめですか？</summary><p>嬉野市にある嬉野温泉　御宿　高砂は、楽天トラベルの口コミ548件で総合★4.47。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="480" src="area_onsen_town.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.47・口コミ548件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 548
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Bokido of Hotel Urashima01o4592.jpg by 663highland / CC BY 2.5（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bokido_of_Hotel_Urashima01o4592.jpg/1280px-Bokido_of_Hotel_Urashima01o4592.jpg" rel="nofollow">出典</a>）</li><li>Beech forest in Nyuto Onsenkyo (1).jpg by 掬茶 / CC BY-SA 4.0（<a href="wikimedia" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>

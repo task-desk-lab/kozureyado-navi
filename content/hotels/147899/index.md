@@ -41,9 +41,9 @@ reviewCount: 58
 
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">湯沸かしポット</span><span class="chip">加湿器</span><span class="chip">加湿器(貸出)</span></div>
 <h2>お食事</h2><figure class="ph"><img width="720" height="540" src="meal_kaisen.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はお部屋（部屋食）・ダイニングルームで。食事の口コミ評価は★5</p>
-<h2>お風呂</h2><figure class="ph"><img width="720" height="480" src="bath_rotenburo.jpg" alt="お風呂イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">露天風呂など。お風呂の口コミ評価は★4.8</p>
+<h2>お風呂</h2><p class="amb-t">露天風呂など。お風呂の口コミ評価は★4.8</p>
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="num">5</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:96%"></span></span><span class="num">4.8</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="num">5</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="num">5</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:94%"></span></span><span class="num">4.7</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:98%"></span></span><span class="num">4.9</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「広い部屋に赤ちゃん用の布団をベッドの横と食事場所の2箇所に用意してくださっていて、また赤ちゃん用のアメニティも沢山用意してあるので、とても助かりました」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 58
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>伊豆高原　記念日を祝う宿　別邸ＫＵＲＯの夕食はお部屋（部屋食）・ダイニングルームでいただけます。食事の口コミ評価は★5です。口コミには「子連れということを抜きにしても、お部屋は綺麗だしお料理は美味しいしお風呂も気持ちいいし、大満足の宿でした」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>伊豆高原　記念日を祝う宿　別邸ＫＵＲＯには露天風呂などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>伊豆高原　記念日を祝う宿　別邸ＫＵＲＯは子連れ・赤ちゃん連れにおすすめですか？</summary><p>伊東市にある伊豆高原　記念日を祝う宿　別邸ＫＵＲＯは、楽天トラベルの口コミ58件で総合★4.9。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="233" src="area_sea_coast.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.9・口コミ58件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 58
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>AEON-Mall-Makuhari-Shintoshin 11 2021-11.jpg by RuinDig/Yuki Uchida / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg/1280px-AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg" rel="nofollow">出典</a>）</li><li>Bokido of Hotel Urashima01o4592.jpg by 663highland / CC BY 2.5（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bokido_of_Hotel_Urashima01o4592.jpg/1280px-Bokido_of_Hotel_Urashima01o4592.jpg" rel="nofollow">出典</a>）</li><li>Izu peninsula UNESCO geopark 2022 Sept 12 various 18 34 43 702000.jpeg by Nesnad / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Izu_peninsula_UNESCO_geopark_2022_Sept_12_various_18_34_43_702000.jpeg/1280px-Izu_peninsula_UNESCO_geopark_2022_Sept_12_various_18_34_43_702000.jpeg" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>AEON-Mall-Makuhari-Shintoshin 11 2021-11.jpg by RuinDig/Yuki Uchida / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg/1280px-AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg" rel="nofollow">出典</a>）</li></ul></footer>

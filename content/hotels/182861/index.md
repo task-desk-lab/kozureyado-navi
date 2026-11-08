@@ -43,7 +43,7 @@ reviewCount: 274
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はレストラン(バイキング)で。食事の口コミ評価は★4.63</p>
 
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:93%"></span></span><span class="num">4.63</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.48</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:94%"></span></span><span class="num">4.7</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:93%"></span></span><span class="num">4.64</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:94%"></span></span><span class="num">4.68</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:92%"></span></span><span class="num">4.59</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「子供でもインフィニティプールが楽しるうえ、屋内のプールやサウナは混むこともなくのんびりと快適でとても良かった」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 274
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>沖縄プリンスホテル　オーシャンビューぎのわんの夕食はレストラン(バイキング)でいただけます。食事の口コミ評価は★4.63です。口コミには「とはいえ、子供は満足しており楽しかったようなので、また行くなら食事なしでオフシーズンの安いときに行きたいです」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>沖縄プリンスホテル　オーシャンビューぎのわんには大浴場などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>沖縄プリンスホテル　オーシャンビューぎのわんは子連れ・赤ちゃん連れにおすすめですか？</summary><p>宜野湾市にある沖縄プリンスホテル　オーシャンビューぎのわんは、楽天トラベルの口コミ274件で総合★4.67。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="233" src="area_sea_coast.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.67・口コミ274件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 274
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Izu peninsula UNESCO geopark 2022 Sept 12 various 18 34 43 702000.jpeg by Nesnad / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Izu_peninsula_UNESCO_geopark_2022_Sept_12_various_18_34_43_702000.jpeg/1280px-Izu_peninsula_UNESCO_geopark_2022_Sept_12_various_18_34_43_702000.jpeg" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>

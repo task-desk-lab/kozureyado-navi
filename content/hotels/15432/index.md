@@ -43,7 +43,7 @@ reviewCount: 4677
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はレストラン・レストラン(バイキング)で。食事の口コミ評価は★4.47</p>
 
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:89%"></span></span><span class="num">4.47</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:80%"></span></span><span class="num">4.01</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:84%"></span></span><span class="num">4.22</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:86%"></span></span><span class="num">4.31</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:86%"></span></span><span class="num">4.29</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:82%"></span></span><span class="num">4.09</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「朝食もベビーカーがあるという事で広い席を案内してくださり、スタッフの方も優しく声を掛けてくださって終始ニコニコの娘でした」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 4677
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>ホテルプラザ神戸の夕食はレストラン・レストラン(バイキング)でいただけます。食事の口コミ評価は★4.47です。口コミには「朝食も郷土料理や絶品オムレツ、デザートもしっかり美味しくて大人も子供も満足できる内容でした◎」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>ベビーベッドは借りられますか？</summary><p>ホテルプラザ神戸は客室設備にベビーベッドの記載があります。台数に限りがある場合があるので、予約時のリクエストがおすすめです。</p></details><details><summary>ホテルプラザ神戸は子連れ・赤ちゃん連れにおすすめですか？</summary><p>神戸市にあるホテルプラザ神戸は、楽天トラベルの口コミ4677件で総合★4.28。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="480" src="area_onsen_town.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.28・口コミ4677件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 4677
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Beech forest in Nyuto Onsenkyo (1).jpg by 掬茶 / CC BY-SA 4.0（<a href="wikimedia" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>

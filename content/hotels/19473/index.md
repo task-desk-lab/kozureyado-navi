@@ -43,7 +43,7 @@ reviewCount: 130
 <h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はダイニングルームで。食事の口コミ評価は★4.9</p>
 
 
-<h2>子連れ目線の評価</h2>
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
 <div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:98%"></span></span><span class="num">4.9</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.49</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="num">4.52</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:96%"></span></span><span class="num">4.8</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:96%"></span></span><span class="num">4.78</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:91%"></span></span><span class="num">4.53</span></div></div>
 
 <h2>泊まった人の声</h2><blockquote class="rev">「食事も偏食の子どもに合わせたメニューで作っていただいて、子どもも完食し、とても助かりました」<cite>— 楽天トラベルの口コミより</cite></blockquote>
@@ -52,7 +52,6 @@ reviewCount: 130
 
 <h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>Ｃｏｕｎｔｒｙ　Ｈｏｔｅｌ　ＲＥＤＦＯＸ（カントリーホテル　レッドフォックス）の夕食はダイニングルームでいただけます。食事の口コミ評価は★4.9です。口コミには「料理も美味しいし、写真は子供用のプレートでしたがちょうどいいボリュームでした」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>Ｃｏｕｎｔｒｙ　Ｈｏｔｅｌ　ＲＥＤＦＯＸ（カントリーホテル　レッドフォックス）には大浴場などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>Ｃｏｕｎｔｒｙ　Ｈｏｔｅｌ　ＲＥＤＦＯＸ（カントリーホテル　レッドフォックス）は子連れ・赤ちゃん連れにおすすめですか？</summary><p>裾野市にあるＣｏｕｎｔｒｙ　Ｈｏｔｅｌ　ＲＥＤＦＯＸ（カントリーホテル　レッドフォックス）は、楽天トラベルの口コミ130件で総合★4.7。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
 
-<h2>このエリアの雰囲気</h2><figure class="ph"><img width="720" height="482" src="area_lake_fuji_2.jpg" alt="エリアイメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure>
 
 <div class="cta">
 <p class="pre">★4.7・口コミ130件のこの宿、空いてる日をチェック</p>
@@ -62,4 +61,4 @@ reviewCount: 130
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 <p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li><li>Lake Kawaguchiko Sakura Mount Fuji 1.JPG by Midori / CC BY 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Lake_Kawaguchiko_Sakura_Mount_Fuji_1.JPG/1280px-Lake_Kawaguchiko_Sakura_Mount_Fuji_1.JPG" rel="nofollow">出典</a>）</li></ul></footer>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>
