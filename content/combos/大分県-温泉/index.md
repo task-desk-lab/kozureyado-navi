@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "大分県"
 comboPurpose: "温泉"
 hotelCount: 5
+noindex: true
 ---

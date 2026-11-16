@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "静岡県"
 comboPurpose: "部屋食"
 hotelCount: 15
+noindex: true
 ---

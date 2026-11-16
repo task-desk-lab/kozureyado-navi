@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "鹿児島県"
 comboPurpose: "貸切風呂"
 hotelCount: 2
+noindex: true
 ---

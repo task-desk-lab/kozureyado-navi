@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "岡山県"
 comboPurpose: "温泉"
 hotelCount: 2
+noindex: true
 ---

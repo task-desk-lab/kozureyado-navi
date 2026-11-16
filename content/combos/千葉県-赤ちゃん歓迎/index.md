@@ -5,4 +5,5 @@ date: "2026-10-26"
 comboArea: "千葉県"
 comboPurpose: "赤ちゃん歓迎"
 hotelCount: 2
+noindex: true
 ---

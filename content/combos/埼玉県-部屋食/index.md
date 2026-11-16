@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "埼玉県"
 comboPurpose: "部屋食"
 hotelCount: 2
+noindex: true
 ---

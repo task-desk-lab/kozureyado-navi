@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "群馬県"
 comboPurpose: "温泉"
 hotelCount: 6
+noindex: true
 ---

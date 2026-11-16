@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "山口県"
 comboPurpose: "部屋食"
 hotelCount: 3
+noindex: true
 ---

@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "和歌山県"
 comboPurpose: "貸切風呂"
 hotelCount: 5
+noindex: true
 ---

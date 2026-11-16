@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "島根県"
 comboPurpose: "ベビーベッドあり"
 hotelCount: 2
+noindex: true
 ---

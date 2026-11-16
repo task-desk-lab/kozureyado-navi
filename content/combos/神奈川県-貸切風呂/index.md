@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "神奈川県"
 comboPurpose: "貸切風呂"
 hotelCount: 6
+noindex: true
 ---

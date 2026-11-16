@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "北海道"
 comboPurpose: "温泉"
 hotelCount: 5
+noindex: true
 ---

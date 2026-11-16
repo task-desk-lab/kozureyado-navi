@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "岩手県"
 comboPurpose: "温泉"
 hotelCount: 3
+noindex: true
 ---

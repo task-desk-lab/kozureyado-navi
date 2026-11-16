@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "静岡県"
 comboPurpose: "温泉"
 hotelCount: 17
+noindex: true
 ---

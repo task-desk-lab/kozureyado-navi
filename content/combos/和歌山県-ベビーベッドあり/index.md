@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "和歌山県"
 comboPurpose: "ベビーベッドあり"
 hotelCount: 2
+noindex: true
 ---

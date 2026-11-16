@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "山梨県"
 comboPurpose: "温泉"
 hotelCount: 5
+noindex: true
 ---

@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "栃木県"
 comboPurpose: "グランピング"
 hotelCount: 2
+noindex: true
 ---

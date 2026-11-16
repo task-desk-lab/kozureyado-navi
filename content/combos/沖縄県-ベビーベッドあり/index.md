@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "沖縄県"
 comboPurpose: "ベビーベッドあり"
 hotelCount: 3
+noindex: true
 ---

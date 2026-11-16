@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "熊本県"
 comboPurpose: "貸切風呂"
 hotelCount: 4
+noindex: true
 ---

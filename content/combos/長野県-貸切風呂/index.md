@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "長野県"
 comboPurpose: "貸切風呂"
 hotelCount: 17
+noindex: true
 ---

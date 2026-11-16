@@ -5,4 +5,5 @@ date: "2026-06-21"
 comboArea: "北海道"
 comboPurpose: "ベビーベッドあり"
 hotelCount: 2
+noindex: true
 ---
