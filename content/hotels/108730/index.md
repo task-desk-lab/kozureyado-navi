@@ -1,0 +1,65 @@
+---
+title: "下呂温泉 紅葉館別館 わん泊亭の赤ちゃん・子連れ口コミ｜★4.25・ゆったりした客室"
+description: "下呂温泉　紅葉館別館　わん泊亭（下呂市）は子連れ・赤ちゃん連れにおすすめ？楽天トラベルの口コミ1058件・★4.25から、「ゆったりした客室」など子供にうれしいポイント、設備・お食事・お風呂をまとめました。"
+date: "2026-11-16"
+hotelNo: 108730
+hotelName: "下呂温泉　紅葉館別館　わん泊亭"
+areas: ["岐阜県"]
+areaShort: "下呂市"
+cities: ["下呂市"]
+purposes: ["貸切風呂", "温泉"]
+priceFrom: 8000
+facilities: []
+ogImage: "https://img.travel.rakuten.co.jp/share/HOTEL/108730/108730.jpg"
+affUrl: "https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D108730"
+ratingValue: 4.25
+reviewCount: 1058
+---
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Hotel", "name": "下呂温泉　紅葉館別館　わん泊亭", "url": "https://kozureyado-navi.com/hotels/108730/", "address": {"@type": "PostalAddress", "addressCountry": "JP", "streetAddress": "岐阜県下呂市湯之島544"}, "image": "https://img.travel.rakuten.co.jp/share/HOTEL/108730/108730.jpg", "aggregateRating": {"@type": "AggregateRating", "ratingValue": 4.25, "reviewCount": 1058, "bestRating": 5, "name": "楽天トラベルの口コミ評価"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "子連れ宿ナビ", "item": "https://kozureyado-navi.com/"}, {"@type": "ListItem", "position": 2, "name": "下呂温泉　紅葉館別館　わん泊亭", "item": "https://kozureyado-navi.com/hotels/108730/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "赤ちゃん・子供の食事はどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "下呂温泉　紅葉館別館　わん泊亭の夕食はレストランでいただけます。食事の口コミ評価は★4.38です。口コミには「食事の際は子供用のイスが2種類と、ベビーベッドもあったので赤ちゃん連れで行っても安心です」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。"}}, {"@type": "Question", "name": "子連れでもお風呂に入りやすいですか？", "acceptedAnswer": {"@type": "Answer", "text": "下呂温泉　紅葉館別館　わん泊亭には大浴場・露天風呂などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。"}}, {"@type": "Question", "name": "下呂温泉　紅葉館別館　わん泊亭は子連れ・赤ちゃん連れにおすすめですか？", "acceptedAnswer": {"@type": "Answer", "text": "下呂市にある下呂温泉　紅葉館別館　わん泊亭は、楽天トラベルの口コミ1058件で総合★4.25。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。"}}]}</script>
+<nav class="crumb"><a href="/">子連れ宿ナビ</a> <span>›</span> <a href="/areas/岐阜県/">岐阜県</a> <span>›</span> <a href="/cities/下呂市/">下呂市</a></nav>
+<header class="hero">
+<figure class="ph"><picture><source media="(max-width:739px)" srcset="https://img.travel.rakuten.co.jp/HIMG/300/108730.jpg"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/108730/108730.jpg" alt="下呂温泉　紅葉館別館　わん泊亭の外観（下呂市の子連れ向け宿）" loading="eager" fetchpriority="high"></picture><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D108730" target="_blank" rel="nofollow sponsored">この宿の空室・料金を見る（楽天トラベルで見る）</a></p>
+<h1>下呂温泉　紅葉館別館　わん泊亭｜下呂市の子連れにやさしい宿</h1>
+<p class="meta">岐阜県下呂市湯之島544 ・ 1泊 8,000円〜</p>
+<p class="rating">★4.25 <span>（楽天トラベル 口コミ1058件）</span></p>
+</header>
+
+<p class="lead">下呂温泉の中心で食べ歩きにも便利♪愛犬と過ごせるお部屋・家族風呂・室内ミニドッグランも完備！</p>
+
+<p class="intro">下呂温泉　紅葉館別館　わん泊亭は、下呂市にある総合★4.25（楽天トラベルの口コミ1058件）の宿です。子連れ・赤ちゃん連れのご家族からは、「ゆったりした客室」・「ベビーベッド完備」といった点が口コミで支持されています。このページでは、楽天トラベルの口コミから子連れ目線のポイントをまとめました（1泊 8,000円〜）。</p>
+
+<div class="safe"><div class="s"><div class="t">◎ お世話</div><div class="d">ベビー用品・お世話しやすい設備</div></div><div class="s"><div class="t">○ 安全・添い寝</div><div class="d">添い寝・小さな子も安心の部屋</div></div><div class="s"><div class="t">◎ 食事・アレルギー</div><div class="d">離乳食・アレルギー・部屋食など</div></div></div>
+
+<h2>口コミでわかる、子連れにおすすめな理由</h2><div class="reasons"><div class="reason"><span class="rt">接客</span><span class="rx">「子供同様に可愛がっている愛犬への対応としては、とても嬉しかったです」</span></div><div class="reason"><span class="rt">食事</span><span class="rx">「食事会場にはベビー用チェアが用意してあり非常に助かりました」</span></div><div class="reason"><span class="rt">食事</span><span class="rx">「食事の際は子供用のイスが2種類と、ベビーベッドもあったので赤ちゃん連れで行っても安心です」</span></div><div class="reason"><span class="rt">接客</span><span class="rx">「スタッフのサービスもすごくよく、帰り際駐車場で子供が車から靴を落としてしまい、僕でも拾いに行きにくそうなところだったのを拾いに行ってもらってすごく感謝しました」</span></div><div class="reason"><span class="rt">接客</span><span class="rx">「子供がDSのカセットを失くしてしまったのですが、丁寧に探して下さり自宅に送ってくれました」</span></div><div class="reason"><span class="rt">食事</span><span class="rx">「子供達の食事も子供達が喜ぶようなメニューで、とてもありがたかったです」</span></div></div><p class="reason-src">— 楽天トラベルの口コミより（実際に泊まったご家族の声）</p>
+
+<h2>この宿、子供にうれしい</h2><div class="pt"><div class="pt-t">ゆったりした客室</div><div class="pt-b">お部屋が広くて、子供ものびのび過ごせる</div></div>
+<h2>パパママにうれしい</h2><div class="pt"><div class="pt-t">ベビーベッド完備</div><div class="pt-b">持ち込み不要で、赤ちゃん連れも身軽に泊まれる</div></div>
+<details class="evi"><summary>この宿の「子連れにいい」の根拠（口コミ・公式情報）</summary><ul><li><span class="src">公式</span>総合★4.25（1058件）</li><li><span class="src">口コミ</span>食事の際は子供用のイスが2種類と、ベビーベッドもあったので赤ちゃん連れで行っても安心です</li></ul></details>
+
+<h2>お部屋</h2><figure class="ph"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/108730/108730_hy1.jpg" alt="下呂温泉　紅葉館別館　わん泊亭の客室（子連れにうれしい広さ）" loading="lazy"><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D108730" target="_blank" rel="nofollow sponsored">客室つきプランを見る（楽天トラベルで見る）</a></p>
+<h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">湯沸かしポット</span></div>
+<h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食はレストランで。食事の口コミ評価は★4.38</p>
+<h2>お風呂</h2><p class="amb-t">大浴場・露天風呂・サウナ・天然温泉など。お風呂の口コミ評価は★4.1</p>
+
+<h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
+<div class="scores"><div class="bar"><span class="lab">食事</span><span class="track"><span class="fill" style="width:88%"></span></span><span class="num">4.38</span></div><div class="bar"><span class="lab">お風呂</span><span class="track"><span class="fill" style="width:82%"></span></span><span class="num">4.1</span></div><div class="bar"><span class="lab">客室</span><span class="track"><span class="fill" style="width:80%"></span></span><span class="num">4.02</span></div><div class="bar"><span class="lab">接客</span><span class="track"><span class="fill" style="width:89%"></span></span><span class="num">4.43</span></div><div class="bar"><span class="lab">立地</span><span class="track"><span class="fill" style="width:80%"></span></span><span class="num">3.98</span></div><div class="bar"><span class="lab">設備</span><span class="track"><span class="fill" style="width:78%"></span></span><span class="num">3.9</span></div></div>
+
+<h2>泊まった人の声</h2><blockquote class="rev">「食事会場におられたスタッフさんは子供への配慮が素晴らしかったので、とてもありがたかったです」<cite>— 楽天トラベルの口コミより</cite></blockquote>
+
+<h2>ほかにも、こんな口コミがありました</h2><ul class="voices"><li><span class="vt">子連れ歓迎</span><span class="vx">「立地もよく、子供たちも買い物したり、飽きずに楽しむことができました」</span></li><li><span class="vt">食事</span><span class="vx">「食事の多さにびっくりで子供たちも大満足」</span></li><li><span class="vt">子連れ歓迎</span><span class="vx">「子供や、男性にはボリュームもあり良かったです」</span></li><li><span class="vt">お風呂</span><span class="vx">「温泉もグループ内のホテルのものが無料で利用させてもらえ（送迎付きで）、子供たちもたいへん楽しんでくれました」</span></li><li><span class="vt">食事</span><span class="vx">「食事は、ホテルくさかべアルメリアのディナーバイキングで、親も子供も大満足でした」</span></li></ul><p class="reason-src">— いずれも楽天トラベルに寄せられた、実際に泊まったご家族の声です。</p>
+
+<h2>よくある質問</h2><div class="faq"><details><summary>赤ちゃん・子供の食事はどうなりますか？</summary><p>下呂温泉　紅葉館別館　わん泊亭の夕食はレストランでいただけます。食事の口コミ評価は★4.38です。口コミには「食事の際は子供用のイスが2種類と、ベビーベッドもあったので赤ちゃん連れで行っても安心です」といった声もありました。離乳食やアレルギー対応は宿により異なるため、予約時にご確認ください。</p></details><details><summary>子連れでもお風呂に入りやすいですか？</summary><p>下呂温泉　紅葉館別館　わん泊亭には大浴場・露天風呂などがあります。貸切・家族風呂があれば、まわりを気にせず子供と入れます。</p></details><details><summary>下呂温泉　紅葉館別館　わん泊亭は子連れ・赤ちゃん連れにおすすめですか？</summary><p>下呂市にある下呂温泉　紅葉館別館　わん泊亭は、楽天トラベルの口コミ1058件で総合★4.25。本ページでは、その口コミから子連れ目線で評価の高かったポイントをまとめています。</p></details></div>
+
+
+
+<div class="cta">
+<p class="pre">★4.25・口コミ1058件のこの宿、空いてる日をチェック</p>
+<a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D108730" target="_blank" rel="nofollow sponsored">
+空室・料金を楽天トラベルで見る →</a>
+<span class="sub-link"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D108730" target="_blank" rel="nofollow sponsored">料金・割引クーポンも見る →</a></span>
+<p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
+<p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
+</div>
+<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>
