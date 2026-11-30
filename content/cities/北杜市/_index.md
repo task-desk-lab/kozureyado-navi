@@ -4,4 +4,5 @@ description: "山梨県北杜市で子連れ・赤ちゃん連れにやさしい
 cityName: "北杜市"
 cityPref: "山梨県"
 hotelCount: 2
+noindex: true
 ---
