@@ -323,5 +323,15 @@ body:has(.sticky-cta){padding-bottom:76px}
 .cta-cond{display:block;margin-top:4px;font-size:.74rem;color:var(--sub);line-height:1.6}
 .cta .cta-cond{margin-top:10px}
 /* K4: ふるさと納税の1行（CTA欄の中・テキストリンク） */
-.furusato{margin:14px 0 0;font-size:.86rem;line-height:1.6}
-.furusato a{color:var(--terra-d);font-weight:600;text-decoration:none;border-bottom:1px solid #e6d3c9}
+.furusato,.sale-line{margin:14px 0 0;font-size:.86rem;line-height:1.6}
+.furusato a,.sale-line a{color:var(--terra-d);font-weight:600;text-decoration:none;border-bottom:1px solid #e6d3c9}
+/* K2: 春休み・GW ページ（冒頭の目安・ページ内絞り込み） */
+.kc-box{margin:.6em 0 1em}
+.sfilter{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:var(--radius-s);padding:12px 16px;margin:12px 0 4px;font-size:.88rem;color:var(--ink-2)}
+.sfilter .cl{font-size:.82rem;font-weight:700;color:var(--sub)}
+.sfilter label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.sfilter .sf-n{font-size:.8rem;color:var(--sub)}
+.sb .kcheck{margin:.6em 0 .2em}
+.sb .kcheck .kc-r{grid-template-columns:6.5em 1fr;padding:8px 2px}
+.sb .kcheck dd{font-size:.84rem}

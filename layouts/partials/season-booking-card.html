@@ -1,0 +1,30 @@
+{{- /* 春休み・GW ページの宿カード（K2 2026-12）。ctx: dict "no" "key"(季節slug) "page"(季節ページ)
+     中身は data/season_booking.json（svf src/travel/conditions.py）= 楽天トラベルの注意事項・キャンセル規定の原文、
+     楽天の施設データ、空室検索の結果（確認日つき）だけ。無い項目は「楽天データに記載なし」。
+     data-sf / data-fee はページ内の絞り込み用（URL は変えない）。 */ -}}
+{{- with site.GetPage (printf "/hotels/%s" .no) }}
+  {{- $h := . }}
+  {{- $b := index hugo.Data.season_booking $.no | default dict }}
+  {{- $ev := index (index (index hugo.Data.conditions $.no | default dict) "season_x" | default dict) $.key }}
+  {{- $p := $.page }}
+  {{- $miss := "楽天データに記載なし→予約時に確認" }}
+  <div class="cc sb" data-sf="{{ if $b.sleepFree }}1{{ else }}0{{ end }}" data-fee="{{ if $b.fee }}1{{ else }}0{{ end }}">
+    {{ partial "hotel-card.html" $h }}
+    <div class="ev">
+      {{- with $ev }}{{ with .reason }}<span class="ev-o">{{ . }}</span>{{ end }}
+      {{- range first 1 .quotes }}<p class="ev-q">「{{ strings.TrimLeft "・･-ー " . }}」<span class="ev-s">口コミより</span></p>{{ end }}{{ end }}
+      <dl class="kcheck">
+        <div class="kc-r"><dt>{{ $p.Params.dateLabel }}泊</dt><dd>
+          {{- $v := index ($b.vacancy | default dict) $.key }}
+          {{- if eq $v true }}大人2・幼児1で空室あり（{{ $p.Params.vacancyChecked }} 楽天トラベルの空室検索）
+          {{- else if eq $v false }}{{ $p.Params.vacancyChecked }}の空室検索では出ませんでした（満室・受付前・条件に合うプランなしのいずれか）
+          {{- else }}{{ $miss }}{{ end }}</dd></div>
+        <div class="kc-r"><dt>幼児料金</dt><dd>{{ with $b.fee }}{{ range $i, $s := . }}{{ if $i }}<br>{{ end }}「{{ $s }}」<span class="kc-s">宿の記載</span>{{ end }}{{ else }}{{ $miss }}{{ end }}</dd></div>
+        <div class="kc-r"><dt>添い寝無料</dt><dd>{{ with $b.sleepFree }}{{ with .label }}{{ . }}は無料 {{ end }}「{{ .text }}」<span class="kc-s">宿の記載</span>{{ else }}{{ $miss }}{{ end }}</dd></div>
+        <div class="kc-r"><dt>キャンセル規定</dt><dd>{{ with $b.cancel }}{{ range $i, $s := . }}{{ if $i }}<br>{{ end }}{{ $s }}{{ end }}<span class="kc-s">宿の記載</span>{{ else }}{{ $miss }}{{ end }}</dd></div>
+        {{- with $b.play }}<div class="kc-r"><dt>遊べる設備</dt><dd>{{ delimit . "・" }}<span class="kc-s">楽天の施設データ</span></dd></div>{{ end }}
+      </dl>
+      <p class="textlink"><a href="{{ index ($b.url | default dict) $.key | default $h.Params.affUrl }}" target="_blank" rel="nofollow sponsored" data-cta="season">{{ $.key }}（{{ $p.Params.dateLabel }}泊）の空室・料金を見る（楽天トラベル）</a><span class="cta-cond">{{ $p.Params.dateLabel }}泊・大人2・幼児1（食事・布団なし）で検索。日付・人数は楽天の画面で変更できます</span></p>
+    </div>
+  </div>
+{{- end }}

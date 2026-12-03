@@ -27,12 +27,26 @@
     {{ range .Params.regions }}{{ if .indexed }}{{ with site.GetPage (printf "/season/%s/%s" $slug .name) }}<a class="fchip area" href="{{ .RelPermalink }}">{{ .Params.region }} <b>{{ .Params.hotelCount }}</b></a>{{ end }}{{ else }}<a class="fchip area" href="#r-{{ .name }}">{{ .name }} <b>{{ .n }}</b></a>{{ end }}{{ end }}
   </div></div>
 </div>
+{{ if .Params.booking }}
+{{- /* 春休み・GW（K2 2026-12）: 子ページ（8軒以上の地方）がある地方は先頭4軒＋子ページへ、無い地方は全部をここに載せる */ -}}
+<div class="wrap">{{ partial "season-booking-head.html" . }}</div>
+{{ range .Params.regions }}
+  {{ $r := .name }}{{ $nos := .hotels }}
+  {{ $rp := cond .indexed (site.GetPage (printf "/season/%s/%s" $slug $r)) nil }}
+  <div data-sreg>
+  <div class="wrap"><h2 class="sec-h" id="r-{{ $r }}">{{ $r }}で{{ $slug }}に子連れで泊まる宿</h2></div>
+  <div class="list">{{ range (cond (ne $rp nil) (first 4 $nos) $nos) }}{{ partial "season-booking-card.html" (dict "no" . "key" $slug "page" $p) }}{{ end }}</div>
+  {{ with $rp }}{{ if gt (len $nos) 4 }}<div class="wrap"><p class="more"><a href="{{ .RelPermalink }}">{{ $r }}の{{ $slug }}向けの宿をすべて見る（{{ .Params.hotelCount }}軒）→</a></p></div>{{ end }}{{ end }}
+  </div>
+{{ end }}
+{{ else }}
 {{ range .Params.regions }}
   {{ $r := .name }}{{ $rp := site.GetPage (printf "/season/%s/%s" $slug $r) }}
   {{ $nos := slice }}{{ with $rp }}{{ $nos = .Params.hotels }}{{ end }}
   <div class="wrap"><h2 class="sec-h" id="r-{{ $r }}">{{ $r }}で{{ $slug }}に子連れで泊まる宿</h2></div>
   <div class="list">{{ range first 4 $nos }}{{ partial "cond-hotel.html" (dict "no" . "kind" "season" "key" $slug) }}{{ end }}</div>
   {{ if and .indexed (gt (len $nos) 4) }}{{ with $rp }}<div class="wrap"><p class="more"><a href="{{ .RelPermalink }}">{{ $r }}の{{ $slug }}向けの宿をすべて見る（{{ .Params.hotelCount }}軒）→</a></p></div>{{ end }}{{ end }}
+{{ end }}
 {{ end }}
 {{ partial "cond-others.html" (dict "slug" "" "region" "") }}
 {{ partial "list-jsonld.html" (dict "name" .Params.h1 "crumbs" (slice (dict "name" "子連れ宿ナビ" "url" "/") (dict "name" "季節の特集" "url" "/season/") (dict "name" $slug "url" .RelPermalink)) "hotels" .Params.hotels) }}

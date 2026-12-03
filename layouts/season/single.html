@@ -17,7 +17,12 @@
     {{ range $prefs }}{{ with site.GetPage (printf "/areas/%s" .k) }}<a class="fchip area" href="{{ .RelPermalink }}">{{ cond (eq .Title "京都") "京都府" .Title }}の子連れ宿</a>{{ end }}{{ end }}
   </div></div>
 </div>
+{{ if .Params.booking }}
+<div class="wrap">{{ partial "season-booking-head.html" . }}</div>
+<div class="list">{{ $p := . }}{{ range $nos }}{{ partial "season-booking-card.html" (dict "no" . "key" $slug "page" $p) }}{{ end }}</div>
+{{ else }}
 <div class="list">{{ range $nos }}{{ partial "cond-hotel.html" (dict "no" . "kind" "season" "key" $slug) }}{{ end }}</div>
+{{ end }}
 <div class="wrap"><div class="cross"><div class="cl">{{ $slug }}の宿をほかの地方で探す</div><div class="chips">
   <a class="fchip" href="{{ $hub.RelPermalink }}">全国</a>
   {{ range $hub.Params.regions }}{{ if and .indexed (ne .name $r) }}{{ with site.GetPage (printf "/season/%s/%s" $slug .name) }}<a class="fchip area" href="{{ .RelPermalink }}">{{ .Params.region }} <b>{{ .Params.hotelCount }}</b></a>{{ end }}{{ end }}{{ end }}

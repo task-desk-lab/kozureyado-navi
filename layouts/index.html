@@ -34,7 +34,7 @@
   {{ end }}
   {{ with site.GetPage "/season" }}
   <h2 class="sec-h">季節の特集</h2>
-  {{ $sphoto := dict "年末年始" "season-newyear" "冬休み" "season-winter" }}
+  {{ $sphoto := dict "年末年始" "season-newyear" "冬休み" "season-winter" "春休み" "family-room" "GW" "boy-laugh" }}
   <div class="ptiles wide" data-sec="season">
     {{ range .Params.seasons }}{{ $slug := .slug }}{{ with site.GetPage (printf "/season/%s" .slug) }}<a class="ptile" href="{{ .RelPermalink }}">{{ partial "photo.html" (dict "name" (index $sphoto $slug | default "onsen-town") "alt" .Params.h1) }}<span class="pl">{{ .Params.h1 }}<b>{{ .Params.hotelCount }}軒</b></span></a>{{ end }}{{ end }}
   </div>

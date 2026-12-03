@@ -1,0 +1,22 @@
+{{- /* 春休み・GW ページの冒頭（K2 2026-12）。ctx = 季節ページ（hub / 地方）。
+     予約開始の目安 = 空室検索の結果（確認日つき）で言えることだけ。冬休みは年末年始の特集が担う。
+     セールの1行（T8）は楽天の告知で期間を確認したときだけ front matter の sale に入り、until を過ぎると消える。
+     絞り込みはページ内 JS（URL を変えない）。 */ -}}
+{{- $p := . }}
+<div class="kc-box">
+  <dl class="kcheck">
+    <div class="kc-r"><dt>予約開始の目安</dt><dd>楽天トラベルでは受付開始が宿ごとに違います。{{ with $p.Params.vacancyChecked }}{{ . }}時点で、{{ $p.Params.dateLabel }}泊・大人2・幼児1（食事・布団なし）の空室検索に出た宿は、このページの{{ $p.Params.hotelCount }}軒のうち{{ $p.Params.vacancyFound }}軒でした（各宿の欄に表示）。{{ end }}出なかった宿は、満室・受付前・条件に合うプランなしのいずれかです。</dd></div>
+    <div class="kc-r"><dt>キャンセル規定</dt><dd>各宿の欄に、楽天トラベルに宿が載せている規定をそのまま載せています（{{ $p.Params.policyFetched }}取得）。プランによって違う場合があります。</dd></div>
+    <div class="kc-r"><dt>幼児料金の目安</dt><dd>宿が注意事項に書いている幼児・添い寝の料金を、宿ごとにそのまま載せています。書いていない宿は「楽天データに記載なし」です。</dd></div>
+    <div class="kc-r"><dt>4歳が遊べる設備</dt><dd>楽天の施設データにキッズスペース・プール・卓球などがある宿だけ、各宿の欄に載せています。</dd></div>
+  </dl>
+  <p class="reason-src">冬休み（12/26〜1/7ごろ）の宿は <a href="{{ "/season/年末年始/" | relURL }}">年末年始の特集</a> で扱っています。</p>
+  {{- with $p.Params.sale }}<p class="sale-line" data-until="{{ .until }}"><a href="{{ .url }}" target="_blank" rel="nofollow sponsored">{{ .name }}: {{ .period }}（{{ .checked }} 楽天トラベルの告知で確認）→</a></p>{{ end }}
+</div>
+<div class="sfilter" data-sfilter>
+  <span class="cl">この中で絞り込む</span>
+  <label><input type="checkbox" data-f="sf"> 添い寝無料の記載あり（{{ $p.Params.nSleepFree }}軒）</label>
+  <label><input type="checkbox" data-f="fee"> 幼児料金の記載あり（{{ $p.Params.nFee }}軒）</label>
+  <span class="sf-n" aria-live="polite"></span>
+</div>
+<script>(function(){var box=document.querySelector('[data-sfilter]');if(!box)return;function run(){var sf=box.querySelector('[data-f=sf]').checked,fee=box.querySelector('[data-f=fee]').checked,n=0;document.querySelectorAll('.sb').forEach(function(c){var ok=(!sf||c.getAttribute('data-sf')==='1')&&(!fee||c.getAttribute('data-fee')==='1');c.hidden=!ok;if(ok)n++});document.querySelectorAll('[data-sreg]').forEach(function(r){r.hidden=!r.querySelector('.sb:not([hidden])')});box.querySelector('.sf-n').textContent=(sf||fee)?n+'軒を表示中':''}box.addEventListener('change',run)})()</script>
