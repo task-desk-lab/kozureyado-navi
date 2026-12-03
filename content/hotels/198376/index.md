@@ -40,7 +40,7 @@ reviewCount: 52
 
 
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">加湿器(貸出)</span><span class="chip">湯沸かしポット(貸出)</span></div>
-<h2>お食事</h2><figure class="ph"><img width="720" height="540" src="meal_kaisen.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">食事の口コミ評価は★4.46</p>
+<h2>お食事</h2><p class="amb-t">食事の口コミ評価は★4.46</p>
 
 
 <h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
@@ -60,6 +60,4 @@ reviewCount: 52
 空室・料金を楽天トラベルで見る →</a>
 <span class="sub-link"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D198376" target="_blank" rel="nofollow sponsored">料金・割引クーポンも見る →</a></span>
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
-<p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>AEON-Mall-Makuhari-Shintoshin 11 2021-11.jpg by RuinDig/Yuki Uchida / CC BY 4.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg/1280px-AEON-Mall-Makuhari-Shintoshin_11_2021-11.jpg" rel="nofollow">出典</a>）</li></ul></footer>

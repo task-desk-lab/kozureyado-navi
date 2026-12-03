@@ -40,7 +40,7 @@ reviewCount: 351
 
 <h2>お部屋</h2><figure class="ph"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/2016/2016_heya.jpg" alt="大自然の静寂と天然自噴温泉を愉しむ湯宿　亀山温泉ホテルの客室（子連れにうれしい広さ）" loading="lazy"><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D2016" target="_blank" rel="nofollow sponsored">客室つきプランを見る（楽天トラベルで見る）</a></p>
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">湯沸かしポット</span><span class="chip">加湿器(貸出)</span><span class="chip">ボードゲームや絵本など家族やお子様と遊べるグッズの貸出</span></div>
-<h2>お食事</h2><figure class="ph"><img width="720" height="540" src="meal_kinmedai.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食は食事処・食堂で。食事の口コミ評価は★4.67</p>
+<h2>お食事</h2><p class="amb-t">夕食は食事処・食堂で。食事の口コミ評価は★4.67</p>
 <h2>お風呂</h2><p class="amb-t">大浴場・露天風呂・家族風呂・天然温泉など。お風呂の口コミ評価は★4.33</p>
 
 <h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
@@ -60,6 +60,5 @@ reviewCount: 351
 空室・料金を楽天トラベルで見る →</a>
 <span class="sub-link"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D2016" target="_blank" rel="nofollow sponsored">料金・割引クーポンも見る →</a></span>
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
-<p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
 

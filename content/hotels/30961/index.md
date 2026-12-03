@@ -40,7 +40,7 @@ reviewCount: 224
 
 <h2>お部屋</h2><figure class="ph"><img src="https://img.travel.rakuten.co.jp/share/HOTEL/30961/30961_kan.jpg" alt="山×星×川の温泉宿　岩寿荘（ＩＷＡＳＵＳＯ）の客室（子連れにうれしい広さ）" loading="lazy"><figcaption class="credit">画像: 楽天トラベル</figcaption></figure><p class="textlink"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D30961" target="_blank" rel="nofollow sponsored">客室つきプランを見る（楽天トラベルで見る）</a></p>
 <h2>子連れにうれしい設備</h2><div class="chips"><span class="chip">湯沸かしポット</span><span class="chip">卓球</span></div>
-<h2>お食事</h2><figure class="ph"><img width="720" height="424" src="meal_kaiseki.jpg" alt="お食事イメージ" loading="lazy"><figcaption class="credit">※写真はイメージです</figcaption></figure><p class="amb-t">夕食は個室・広間で。食事の口コミ評価は★4.42</p>
+<h2>お食事</h2><p class="amb-t">夕食は個室・広間で。食事の口コミ評価は★4.42</p>
 <h2>お風呂</h2><p class="amb-t">大浴場・露天風呂・サウナ・家族風呂など。お風呂の口コミ評価は★4.29</p>
 
 <h2>項目別の評価（楽天トラベルの全宿泊者の平均）</h2>
@@ -59,6 +59,4 @@ reviewCount: 224
 空室・料金を楽天トラベルで見る →</a>
 <span class="sub-link"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D30961" target="_blank" rel="nofollow sponsored">料金・割引クーポンも見る →</a></span>
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
-<p class="tags">#子連れ旅行 #子連れ温泉 #子連れ宿 #家族旅行 #赤ちゃん連れ旅行 #子連れ旅 #温泉旅行 #子連れお出かけ #ファミリー旅行 #子連れ宿ナビ</p>
 </div>
-<footer class="credits"><h3>イメージ写真クレジット</h3><ul><li>Breakfast at Tamahan Ryokan, Kyoto.jpg by MichaelMaggs / CC BY-SA 3.0（<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg/1280px-Breakfast_at_Tamahan_Ryokan%2C_Kyoto.jpg" rel="nofollow">出典</a>）</li></ul></footer>
