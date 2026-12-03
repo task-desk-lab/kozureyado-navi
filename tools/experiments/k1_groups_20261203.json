@@ -1,0 +1,450 @@
+{
+ "created": "2026-12-03",
+ "gsc_window": [
+  "2026-11-03",
+  "2026-11-30"
+ ],
+ "order": "clk desc, imp desc, hotelNo asc (query-string URLs merged into the hotel)",
+ "plan": "company/affiliate_growth_plan_20261203.md",
+ "assign": "odd rank = treatment, even rank = control",
+ "baseline_28d": {
+  "treatment": {
+   "n": 30,
+   "clk": 71,
+   "imp": 996,
+   "ctr": 0.0713,
+   "pos": 8.03
+  },
+  "control": {
+   "n": 30,
+   "clk": 58,
+   "imp": 1056,
+   "ctr": 0.0549,
+   "pos": 10.25
+  }
+ },
+ "treatment": [
+  {
+   "hotelNo": 9121,
+   "clk": 16,
+   "imp": 52,
+   "pos": 6.0,
+   "rank": 1
+  },
+  {
+   "hotelNo": 147899,
+   "clk": 5,
+   "imp": 67,
+   "pos": 9.31,
+   "rank": 3
+  },
+  {
+   "hotelNo": 8165,
+   "clk": 5,
+   "imp": 31,
+   "pos": 6.45,
+   "rank": 5
+  },
+  {
+   "hotelNo": 15988,
+   "clk": 4,
+   "imp": 97,
+   "pos": 7.22,
+   "rank": 7
+  },
+  {
+   "hotelNo": 13909,
+   "clk": 3,
+   "imp": 88,
+   "pos": 7.91,
+   "rank": 9
+  },
+  {
+   "hotelNo": 104615,
+   "clk": 3,
+   "imp": 43,
+   "pos": 9.02,
+   "rank": 11
+  },
+  {
+   "hotelNo": 56754,
+   "clk": 3,
+   "imp": 27,
+   "pos": 11.37,
+   "rank": 13
+  },
+  {
+   "hotelNo": 19529,
+   "clk": 3,
+   "imp": 12,
+   "pos": 8.58,
+   "rank": 15
+  },
+  {
+   "hotelNo": 179179,
+   "clk": 2,
+   "imp": 67,
+   "pos": 6.99,
+   "rank": 17
+  },
+  {
+   "hotelNo": 70313,
+   "clk": 2,
+   "imp": 38,
+   "pos": 7.71,
+   "rank": 19
+  },
+  {
+   "hotelNo": 149046,
+   "clk": 2,
+   "imp": 25,
+   "pos": 8.28,
+   "rank": 21
+  },
+  {
+   "hotelNo": 10731,
+   "clk": 2,
+   "imp": 13,
+   "pos": 7.15,
+   "rank": 23
+  },
+  {
+   "hotelNo": 5147,
+   "clk": 2,
+   "imp": 10,
+   "pos": 5.6,
+   "rank": 25
+  },
+  {
+   "hotelNo": 15772,
+   "clk": 2,
+   "imp": 9,
+   "pos": 3.78,
+   "rank": 27
+  },
+  {
+   "hotelNo": 32173,
+   "clk": 2,
+   "imp": 6,
+   "pos": 7.33,
+   "rank": 29
+  },
+  {
+   "hotelNo": 76775,
+   "clk": 1,
+   "imp": 51,
+   "pos": 6.59,
+   "rank": 31
+  },
+  {
+   "hotelNo": 8886,
+   "clk": 1,
+   "imp": 48,
+   "pos": 11.67,
+   "rank": 33
+  },
+  {
+   "hotelNo": 8647,
+   "clk": 1,
+   "imp": 41,
+   "pos": 9.8,
+   "rank": 35
+  },
+  {
+   "hotelNo": 149038,
+   "clk": 1,
+   "imp": 39,
+   "pos": 5.79,
+   "rank": 37
+  },
+  {
+   "hotelNo": 31938,
+   "clk": 1,
+   "imp": 36,
+   "pos": 6.17,
+   "rank": 39
+  },
+  {
+   "hotelNo": 179002,
+   "clk": 1,
+   "imp": 34,
+   "pos": 4.85,
+   "rank": 41
+  },
+  {
+   "hotelNo": 20589,
+   "clk": 1,
+   "imp": 27,
+   "pos": 9.63,
+   "rank": 43
+  },
+  {
+   "hotelNo": 167023,
+   "clk": 1,
+   "imp": 24,
+   "pos": 15.92,
+   "rank": 45
+  },
+  {
+   "hotelNo": 10718,
+   "clk": 1,
+   "imp": 22,
+   "pos": 7.18,
+   "rank": 47
+  },
+  {
+   "hotelNo": 68487,
+   "clk": 1,
+   "imp": 22,
+   "pos": 6.55,
+   "rank": 49
+  },
+  {
+   "hotelNo": 135962,
+   "clk": 1,
+   "imp": 19,
+   "pos": 4.89,
+   "rank": 51
+  },
+  {
+   "hotelNo": 16815,
+   "clk": 1,
+   "imp": 16,
+   "pos": 5.56,
+   "rank": 53
+  },
+  {
+   "hotelNo": 9483,
+   "clk": 1,
+   "imp": 12,
+   "pos": 7.92,
+   "rank": 55
+  },
+  {
+   "hotelNo": 182861,
+   "clk": 1,
+   "imp": 11,
+   "pos": 16.0,
+   "rank": 57
+  },
+  {
+   "hotelNo": 4655,
+   "clk": 1,
+   "imp": 9,
+   "pos": 18.44,
+   "rank": 59
+  }
+ ],
+ "control": [
+  {
+   "hotelNo": 80672,
+   "clk": 6,
+   "imp": 54,
+   "pos": 6.33,
+   "rank": 2
+  },
+  {
+   "hotelNo": 5284,
+   "clk": 5,
+   "imp": 48,
+   "pos": 5.6,
+   "rank": 4
+  },
+  {
+   "hotelNo": 3165,
+   "clk": 4,
+   "imp": 121,
+   "pos": 9.77,
+   "rank": 6
+  },
+  {
+   "hotelNo": 6100,
+   "clk": 4,
+   "imp": 49,
+   "pos": 5.96,
+   "rank": 8
+  },
+  {
+   "hotelNo": 149439,
+   "clk": 3,
+   "imp": 61,
+   "pos": 12.85,
+   "rank": 10
+  },
+  {
+   "hotelNo": 13653,
+   "clk": 3,
+   "imp": 42,
+   "pos": 8.55,
+   "rank": 12
+  },
+  {
+   "hotelNo": 70712,
+   "clk": 3,
+   "imp": 21,
+   "pos": 3.81,
+   "rank": 14
+  },
+  {
+   "hotelNo": 13730,
+   "clk": 2,
+   "imp": 87,
+   "pos": 10.84,
+   "rank": 16
+  },
+  {
+   "hotelNo": 67228,
+   "clk": 2,
+   "imp": 60,
+   "pos": 13.95,
+   "rank": 18
+  },
+  {
+   "hotelNo": 1405,
+   "clk": 2,
+   "imp": 29,
+   "pos": 8.59,
+   "rank": 20
+  },
+  {
+   "hotelNo": 178404,
+   "clk": 2,
+   "imp": 15,
+   "pos": 18.6,
+   "rank": 22
+  },
+  {
+   "hotelNo": 19357,
+   "clk": 2,
+   "imp": 12,
+   "pos": 9.0,
+   "rank": 24
+  },
+  {
+   "hotelNo": 28588,
+   "clk": 2,
+   "imp": 10,
+   "pos": 14.2,
+   "rank": 26
+  },
+  {
+   "hotelNo": 27855,
+   "clk": 2,
+   "imp": 9,
+   "pos": 13.22,
+   "rank": 28
+  },
+  {
+   "hotelNo": 9669,
+   "clk": 1,
+   "imp": 56,
+   "pos": 8.66,
+   "rank": 30
+  },
+  {
+   "hotelNo": 9567,
+   "clk": 1,
+   "imp": 50,
+   "pos": 7.1,
+   "rank": 32
+  },
+  {
+   "hotelNo": 7666,
+   "clk": 1,
+   "imp": 44,
+   "pos": 10.41,
+   "rank": 34
+  },
+  {
+   "hotelNo": 14980,
+   "clk": 1,
+   "imp": 39,
+   "pos": 9.95,
+   "rank": 36
+  },
+  {
+   "hotelNo": 7170,
+   "clk": 1,
+   "imp": 36,
+   "pos": 18.83,
+   "rank": 38
+  },
+  {
+   "hotelNo": 38417,
+   "clk": 1,
+   "imp": 35,
+   "pos": 18.34,
+   "rank": 40
+  },
+  {
+   "hotelNo": 9485,
+   "clk": 1,
+   "imp": 27,
+   "pos": 7.56,
+   "rank": 42
+  },
+  {
+   "hotelNo": 141114,
+   "clk": 1,
+   "imp": 26,
+   "pos": 14.12,
+   "rank": 44
+  },
+  {
+   "hotelNo": 10715,
+   "clk": 1,
+   "imp": 22,
+   "pos": 8.41,
+   "rank": 46
+  },
+  {
+   "hotelNo": 19295,
+   "clk": 1,
+   "imp": 22,
+   "pos": 5.05,
+   "rank": 48
+  },
+  {
+   "hotelNo": 9221,
+   "clk": 1,
+   "imp": 20,
+   "pos": 6.5,
+   "rank": 50
+  },
+  {
+   "hotelNo": 191627,
+   "clk": 1,
+   "imp": 17,
+   "pos": 8.06,
+   "rank": 52
+  },
+  {
+   "hotelNo": 2907,
+   "clk": 1,
+   "imp": 15,
+   "pos": 26.13,
+   "rank": 54
+  },
+  {
+   "hotelNo": 1656,
+   "clk": 1,
+   "imp": 11,
+   "pos": 10.64,
+   "rank": 56
+  },
+  {
+   "hotelNo": 1678,
+   "clk": 1,
+   "imp": 9,
+   "pos": 15.33,
+   "rank": 58
+  },
+  {
+   "hotelNo": 50619,
+   "clk": 1,
+   "imp": 9,
+   "pos": 6.22,
+   "rank": 60
+  }
+ ]
+}
