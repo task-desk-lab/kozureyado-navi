@@ -58,5 +58,6 @@ reviewCount: 56
 <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D183951" target="_blank" rel="nofollow sponsored">
 空室・料金を楽天トラベルで見る →</a>
 <span class="sub-link"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D183951" target="_blank" rel="nofollow sponsored">料金・割引クーポンも見る →</a></span>
+<p class="furusato" data-until="2027-01-01T00:00:00+09:00"><a href="https://hb.afl.rakuten.co.jp/hgc/52ba661c.11c9d9e2.52ba661d.9fa5c02a/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F-%2F-%2Ftg5002174%2F%3Fs%3D2%26sid%3D371253" target="_blank" rel="nofollow sponsored" data-ev="furusato_click">南阿蘇村のふるさと納税で楽天トラベルクーポンを選べます（12/31まで・この宿で使えるかは返礼品ページで確認）→</a></p>
 <p class="note">※当サイトは楽天トラベルのアフィリエイトプログラムを利用しています。</p>
 </div>

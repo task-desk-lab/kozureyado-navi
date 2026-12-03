@@ -46,4 +46,12 @@
        イベント名に欄を入れる(hc_cond 等)= GA4 のカスタム定義登録なしで Data API から欄別に集計できる。
        link_url / link_text は GA4 の組み込みディメンション(linkUrl/linkText)で読める。 */ -}}
 {{ if hugo.IsProduction }}<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var s=a.closest('[data-sec]');if(!s||typeof gtag!=='function')return;gtag('event','hc_'+s.getAttribute('data-sec'),{link_url:a.href,link_text:((a.querySelector('.ct')||a).innerText||'').replace(/\s+/g,' ').trim().slice(0,80),transport_type:'beacon'})},{capture:true})</script>{{ end }}
+{{- /* 送客クリックを送り先ごとに別イベントで送る（2026-12-03、計画 company/affiliate_growth_plan_20261203.md §2・M2）。
+       data-ev があればその名前（ふるさと納税 = furusato_click。北極星と施策判定から除外）、無ければ送り先で決める:
+       楽天トラベル(hb.afl) = rakuten_click / 一休 = ikyu_click / じゃらん = jalan_click（ASP 経由でも飛び先URLで判定）。
+       GA4 拡張計測の click（outbound）は従来どおり別に飛ぶ。cta_pos = 宿ページのCTA位置（fv/table/price/sticky）。
+       あわせて data-until の時刻を過ぎた要素（ふるさと納税の1行など）を消す。 */ -}}
+<script>(function(){function ev(a){var n=a.getAttribute('data-ev');if(n)return n;var h=a.href||'',d=h;try{d=decodeURIComponent(h)}catch(x){}if(/ikyu\.com/.test(d))return'ikyu_click';if(/jalan\.net/.test(d))return'jalan_click';if(/\/\/hb\.afl\.rakuten\.co\.jp\//.test(h))return'rakuten_click';return''}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||typeof gtag!=='function')return;var n=ev(a);if(!n)return;gtag('event',n,{link_url:a.href,link_text:(a.innerText||'').replace(/\s+/g,' ').trim().slice(0,80),cta_pos:a.getAttribute('data-cta')||(a.closest('.sticky-cta')?'sticky':''),transport_type:'beacon'})},{capture:true});
+var now=Date.now();document.querySelectorAll('[data-until]').forEach(function(el){var t=Date.parse(el.getAttribute('data-until'));if(t&&now>=t)el.remove()})})()</script>
 </body></html>

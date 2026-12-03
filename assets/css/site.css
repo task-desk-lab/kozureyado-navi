@@ -312,3 +312,16 @@ body:has(.sticky-cta){padding-bottom:76px}
 .ptile img[src*="yukata-temple"]{object-position:50% 90%}
 .ptile img[src*="cond-"]{object-position:50% 35%}
 .ptile img[src*="season-"]{object-position:60% 40%}
+
+/* ===== 2026-12-03 K1: 0〜3歳の子連れチェック表（罫線区切り・影なし。既存トークンのみ） ===== */
+.kcheck{margin:.5em 0 .4em;padding:0}
+.kcheck .kc-r{display:grid;grid-template-columns:7.5em 1fr;gap:12px;border-bottom:1px solid var(--line);padding:11px 2px}
+.kcheck .kc-r:last-child{border-bottom:0}
+.kcheck dt{font-weight:700;font-size:.86rem;color:var(--ink)}
+.kcheck dd{margin:0;font-size:.9rem;color:var(--ink-2);line-height:1.75}
+.kc-s{display:inline-block;margin-left:6px;font-size:.7rem;color:var(--sub)}
+.cta-cond{display:block;margin-top:4px;font-size:.74rem;color:var(--sub);line-height:1.6}
+.cta .cta-cond{margin-top:10px}
+/* K4: ふるさと納税の1行（CTA欄の中・テキストリンク） */
+.furusato{margin:14px 0 0;font-size:.86rem;line-height:1.6}
+.furusato a{color:var(--terra-d);font-weight:600;text-decoration:none;border-bottom:1px solid #e6d3c9}

@@ -21,6 +21,8 @@
 </div></section>
 <div class="wrap">
   {{ range .Params.guide }}<p class="intro">{{ . }}</p>{{ end }}
+  {{- /* K4（2026-12）: ふるさと納税の1行。data/furusato.json（svf src/travel/furusato.py）がある間だけ。1/1 にブラウザ側で消え、1/4 に remove で外す */ -}}
+  {{ if eq $slug "年末年始" }}{{ with hugo.Data.furusato }}<p class="furusato" data-until="{{ .until }}"><a href="{{ .areaListUrl }}" target="_blank" rel="nofollow sponsored" data-ev="furusato_click">楽天ふるさと納税の「楽天トラベルクーポン」を受け付けている市町村の一覧（寄付は12/31まで）→</a></p>{{ end }}{{ end }}
   <div class="cross"><div class="cl">地方から探す</div><div class="chips">
     {{ range .Params.regions }}{{ if .indexed }}{{ with site.GetPage (printf "/season/%s/%s" $slug .name) }}<a class="fchip area" href="{{ .RelPermalink }}">{{ .Params.region }} <b>{{ .Params.hotelCount }}</b></a>{{ end }}{{ else }}<a class="fchip area" href="#r-{{ .name }}">{{ .name }} <b>{{ .n }}</b></a>{{ end }}{{ end }}
   </div></div>
